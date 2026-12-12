@@ -1,6 +1,5 @@
 import mongoose, { Schema } from "mongoose";
 import { MemberStatus, MemberType } from "../libs/enums/member.enum";
-// Schema first va Code first usulida yasaladi
 
 const memberSchema = new Schema(
   {
@@ -51,7 +50,7 @@ const memberSchema = new Schema(
       default: 0,
     },
   },
-  { timestamps: true }, // createdAt , updatedAt qachon hosil qilingani bildiradi.
+  { timestamps: true },
 );
 
 export default mongoose.model("Member", memberSchema);
